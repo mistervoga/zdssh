@@ -4,6 +4,7 @@
 
 1. [Was ein metrischer Raum ist](#kapitel-1-was-ein-metrischer-raum-ist)
 2. [Abstände nach der Lage der Zahlen](#kapitel-2-abstände-nach-der-lage-der-zahlen)
+   - Vertiefung: [Die Knotenpunkt-Metrik](metrische-raeume/knotenpunkt-metrik.md)
 3. [Abstände nach dem Aufbau der Zahlen](#kapitel-3-abstände-nach-dem-aufbau-der-zahlen)
 4. [Wie man die Räume darstellt](#kapitel-4-wie-man-die-räume-darstellt)
 5. [Nähe, Grenzwerte und Vollständigkeit](#kapitel-5-nähe-grenzwerte-und-vollständigkeit)
@@ -33,7 +34,7 @@ Die **[Betragsmetrik](#betragsmetrik)** misst die Differenz, die **[logarithmisc
 
 $$d_{\text{Betrag}}(x,y) = \lvert x-y \rvert, \qquad d_{\log}(x,y) = \lvert \log_2 x - \log_2 y \rvert$$
 
-Die **[zyklische Metrik](#zyklische-metrik)** biegt den Zahlenstrahl zum Ring, sodass auf 100 wieder 50 folgt. Bei der **[Knotenpunkt-Metrik](#knotenpunkt-metrik)** führt jeder Weg zwischen verschiedenen Zahlen über die Zentrale 75.
+Die **[zyklische Metrik](#zyklische-metrik)** biegt den Zahlenstrahl zum Ring, sodass auf 100 wieder 50 folgt. Bei der **[Knotenpunkt-Metrik](#knotenpunkt-metrik)** führt jeder Weg zwischen verschiedenen Zahlen über die Zentrale 75. Mehr dazu steht im [Artikel zur Knotenpunkt-Metrik](metrische-raeume/knotenpunkt-metrik.md).
 
 $$d_{\text{Ring}}(x,y) = \min(\lvert x-y \rvert,\ 51 - \lvert x-y \rvert), \qquad d_{75}(x,y) = \lvert x-75 \rvert + \lvert y-75 \rvert \ \text{ für } x \ne y$$
 
@@ -142,7 +143,7 @@ Anzahl der Stellen, an denen sich zwei gleich lange Zeichenfolgen unterscheiden,
 
 ### Knotenpunkt-Metrik
 
-Jeder Weg zwischen verschiedenen Punkten führt über eine Zentrale, hier die 75. → [Kapitel 2](#kapitel-2-abstände-nach-der-lage-der-zahlen)
+Jeder Weg zwischen verschiedenen Punkten führt über eine Zentrale, hier die 75. Ausführlich im [eigenen Artikel](metrische-raeume/knotenpunkt-metrik.md). → [Kapitel 2](#kapitel-2-abstände-nach-der-lage-der-zahlen)
 
 ### Kompaktheit
 
