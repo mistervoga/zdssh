@@ -13,12 +13,6 @@ Anhang: [Lexikon](#lexikon) mit allen Fachbegriffen von A bis Z. Verlinkte Begri
 
 ---
 
-
-
-[Inhalt](#inhalt) · [Kapitel 2 →](#kapitel-2-abstände-nach-der-lage-der-zahlen)
-
----
-
 ## Kapitel 1: Was ein metrischer Raum ist
 
 Wie weit ist 50 von 100 entfernt? Naheliegend ist 50, möglich sind aber auch 1, 4 oder ½. Es hängt davon ab, was „Abstand“ bedeuten soll. Ein [metrischer Raum](#metrischer-raum) $(X, d)$ besteht aus einer Menge $X$ und einer Abstandsfunktion $d$. Hier ist $X = \lbrace 50, 51, \dots, 100 \rbrace$, also 51 ganze Zahlen, oder das ganze Intervall $[50, 100]$.
@@ -29,7 +23,7 @@ $$d(x,y) = 0 \Leftrightarrow x = y, \qquad d(x,y) = d(y,x), \qquad d(x,z) \le d(
 
 Nicht jede Idee besteht diesen Test. Bei der quadrierten Differenz $(x-y)^2$ kostet der Weg von 50 nach 100 direkt 2500, über 75 aber nur $625 + 625 = 1250$. Die prozentuale Abweichung ist nicht symmetrisch: Von 50 auf 100 sind es +100 %, zurück nur −50 %.
 
-[← Kapitel 1](#kapitel-1-was-ein-metrischer-raum-ist) · [Inhalt](#inhalt) · [Kapitel 3 →](#kapitel-3-abstände-nach-dem-aufbau-der-zahlen)
+[Inhalt](#inhalt) · [Kapitel 2 →](#kapitel-2-abstände-nach-der-lage-der-zahlen)
 
 ---
 
@@ -45,7 +39,7 @@ $$d_{\text{Ring}}(x,y) = \min(\lvert x-y \rvert,\ 51 - \lvert x-y \rvert), \qqua
 
 Am einfachsten ist die **[diskrete Metrik](#diskrete-metrik)**: Gleiche Zahlen haben Abstand 0, verschiedene immer Abstand 1. Sie passt, wenn Zahlen bloße Namen sind, etwa Buslinien.
 
-[← Kapitel 2](#kapitel-2-abstände-nach-der-lage-der-zahlen) · [Inhalt](#inhalt) · [Kapitel 4 →](#kapitel-4-wie-man-die-räume-darstellt)
+[← Kapitel 1](#kapitel-1-was-ein-metrischer-raum-ist) · [Inhalt](#inhalt) · [Kapitel 3 →](#kapitel-3-abstände-nach-dem-aufbau-der-zahlen)
 
 ---
 
@@ -61,7 +55,7 @@ So sind 64 und 96 zweiadisch nur 1/32 voneinander entfernt, denn ihre Differenz 
 
 Die zweiadische Metrik erfüllt sogar $d(x,z) \le \max(d(x,y), d(y,z))$. Solche Räume heißen [ultrametrisch](#ultrametrik) und lassen sich als Baum zeichnen.
 
-[← Kapitel 3](#kapitel-3-abstände-nach-dem-aufbau-der-zahlen) · [Inhalt](#inhalt) · [Kapitel 5 →](#kapitel-5-nähe-grenzwerte-und-vollständigkeit)
+[← Kapitel 2](#kapitel-2-abstände-nach-der-lage-der-zahlen) · [Inhalt](#inhalt) · [Kapitel 4 →](#kapitel-4-wie-man-die-räume-darstellt)
 
 ---
 
@@ -78,7 +72,7 @@ Wie stark die Wahl der Metrik das Ergebnis verändert, zeigen dieselben Zahlenpa
 | 63, 64 | 1 | 0,023 | 1 | 23 | 7 | 1 | 9 |
 | 64, 96 | 32 | 0,585 | 19 | 32 | 1 | 1/32 | 2 |
 
-[← Kapitel 4](#kapitel-4-wie-man-die-räume-darstellt) · [Inhalt](#inhalt) · [Kapitel 6 →](#kapitel-6-was-sich-damit-beschreiben-lässt)
+[← Kapitel 3](#kapitel-3-abstände-nach-dem-aufbau-der-zahlen) · [Inhalt](#inhalt) · [Kapitel 5 →](#kapitel-5-nähe-grenzwerte-und-vollständigkeit)
 
 ---
 
@@ -94,7 +88,7 @@ Nach dem [Fixpunktsatz von Banach](#fixpunktsatz-von-banach) gibt es deshalb gen
 
 $$100 \to 75 \to 70{,}8333 \to 70{,}7108 \to \dots \to \sqrt{5000}$$
 
-[← Kapitel 5](#kapitel-5-nähe-grenzwerte-und-vollständigkeit) · [Inhalt](#inhalt) · [Lexikon →](#lexikon)
+[← Kapitel 4](#kapitel-4-wie-man-die-räume-darstellt) · [Inhalt](#inhalt) · [Kapitel 6 →](#kapitel-6-was-sich-damit-beschreiben-lässt)
 
 ---
 
@@ -106,7 +100,7 @@ Aus den Zahlen lassen sich auch größere Räume bauen. Paare wie (Temperatur, L
 
 Die Metrik ist damit immer eine Modellentscheidung: Sie legt fest, was als ähnlich gilt, und damit auch, was „nächster Nachbar“, „Ausreißer“ oder „Konvergenz“ bedeuten.
 
-[← Kapitel 6](#kapitel-6-was-sich-damit-beschreiben-lässt) · [Inhalt](#inhalt) · [Lexikon →](#lexikon)
+[← Kapitel 5](#kapitel-5-nähe-grenzwerte-und-vollständigkeit) · [Inhalt](#inhalt) · [Lexikon →](#lexikon)
 
 ---
 
